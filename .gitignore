@@ -1,0 +1,7 @@
+.env
+.env.*
+*.dump
+*.sql.gz
+infocell.sql
+backups/
+*.log
